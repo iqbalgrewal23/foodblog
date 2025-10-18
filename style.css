@@ -1,0 +1,465 @@
+/* CSS Reset and Basic Styles */
+:root {
+    --primary-color: #16a34a; /* Green */
+    --primary-hover: #15803d;
+    --text-dark: #1f2937;
+    --text-light: #4b5563;
+    --bg-light: #f9fafb;
+    --border-color: #d1d5db;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Header */
+header {
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-light);
+    cursor: pointer;
+}
+
+.nav-links a.nav-link:hover {
+    color: var(--primary-color);
+}
+
+.subscribe-btn {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 9999px;
+    transition: background-color 0.3s ease;
+}
+
+.subscribe-btn:hover {
+    background-color: var(--primary-hover);
+    color: white;
+}
+
+.nav-link.active {
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+/* Main Content & Static Pages */
+main {
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
+.page-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.page-container h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 24px;
+    color: var(--text-dark);
+}
+
+.page-container p {
+    margin-bottom: 16px;
+    color: var(--text-light);
+}
+
+/* Contact Form */
+.contact-form {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form-group input, .form-group textarea {
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: 'Inter', sans-serif;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(22, 163, 74, 0.3);
+}
+
+.form-group textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.submit-btn {
+    padding: 12px 20px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    align-self: flex-start;
+}
+
+.submit-btn:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 1.125rem;
+    color: var(--text-light);
+    max-width: 48rem;
+    margin: 0 auto;
+}
+
+/* Search Section */
+.search-section {
+    margin-bottom: 48px;
+}
+
+.search-container {
+    max-width: 36rem;
+    margin: 0 auto;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 12px 24px;
+    border: 1px solid var(--border-color);
+    border-radius: 9999px;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#searchInput:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(22, 163, 74, 0.3);
+}
+
+/* Recipe Grid */
+#recipe-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+}
+
+#no-results {
+    text-align: center;
+    color: #6b7280;
+    margin-top: 32px;
+    font-size: 1.25rem;
+}
+
+/* Recipe Card */
+.recipe-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recipe-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 192px;
+    object-fit: cover;
+}
+
+.recipe-card-content {
+    padding: 24px;
+}
+
+.recipe-card-category {
+    font-size: 0.875rem;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.recipe-card-title {
+    font-size: 1.5rem;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+.recipe-card-description {
+    color: var(--text-light);
+    margin-bottom: 16px;
+}
+
+.recipe-card-meta {
+    display: flex;
+    align-items: center;
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.recipe-card-meta svg {
+    width: 20px;
+    height: 20px;
+    margin-right: 4px;
+}
+
+.recipe-card-meta .separator {
+    margin: 0 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #f3f4f6;
+    margin-top: 64px;
+    padding: 40px 0;
+    text-align: center;
+    color: var(--text-light);
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 16px;
+}
+
+.footer-links a {
+    color: var(--text-light);
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+/* Modal */
+#recipeModal {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+#modalContent {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 20px 25px rgba(0,0,0,0.15);
+    width: 100%;
+    max-width: 56rem; /* 896px */
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-header {
+    position: relative;
+}
+
+.modal-header img {
+    width: 100%;
+    height: 256px;
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+#closeModalBtn {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background-color: white;
+    border-radius: 9999px;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-body {
+    padding: 32px;
+}
+
+.modal-category {
+     font-size: 0.875rem;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.modal-title {
+    font-size: 2.25rem;
+    margin-top: 8px;
+    margin-bottom: 16px;
+}
+
+.modal-description {
+    color: var(--text-light);
+    margin-bottom: 24px;
+}
+
+.modal-meta {
+    display: flex;
+    align-items: center;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    padding: 16px 0;
+    margin-bottom: 32px;
+}
+
+.meta-item {
+    text-align: center;
+    padding: 0 16px;
+}
+
+.meta-item:nth-child(2) {
+    border-left: 1px solid var(--border-color);
+    border-right: 1px solid var(--border-color);
+}
+
+.meta-item p:first-child {
+    font-weight: bold;
+}
+
+.modal-details {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+.modal-details h4 {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+}
+
+.modal-details ul, .modal-details ol {
+    padding-left: 20px;
+    color: var(--text-dark);
+}
+
+.modal-details li {
+    margin-bottom: 8px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Modal Animations */
+.modal-enter {
+    animation: fadeIn 0.3s ease-out;
+}
+.modal-leave {
+    animation: fadeOut 0.3s ease-in;
+}
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+@keyframes fadeOut {
+    from { opacity: 1; transform: scale(1); }
+    to { opacity: 0; transform: scale(0.95); }
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+    #recipe-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .modal-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+     .hero h1 {
+        font-size: 4rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    #recipe-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

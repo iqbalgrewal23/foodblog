@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Adventures - A Food Blog</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a class="logo" data-page="home">Gourmet Adventures</a>
+                <div class="nav-links">
+                    <a class="nav-link" data-page="home">Home</a>
+                    <a class="nav-link" data-page="recipes">Recipes</a>
+                    <a class="nav-link" data-page="about">About</a>
+                    <a class="nav-link" data-page="contact">Contact</a>
+                    <a href="#" class="subscribe-btn">Subscribe</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+    
+        <!-- Home / Recipes Page -->
+        <div id="home-page" class="page-content">
+             <!-- Hero Section -->
+            <section class="hero">
+                <h1 class="font-serif">Deliciously Simple Recipes</h1>
+                <p>Discover a world of flavor with our collection of easy-to-follow recipes for every occasion.</p>
+            </section>
+
+            <!-- Search and Filter -->
+            <section class="search-section">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search for recipes like 'Pasta' or 'Chicken'...">
+                </div>
+            </section>
+
+            <!-- Recipe Grid -->
+            <section id="recipe-grid">
+                <!-- Recipe cards will be injected here by JavaScript -->
+            </section>
+            
+            <div id="no-results" class="hidden">
+                <p>No recipes found. Try a different search!</p>
+            </div>
+        </div>
+
+        <!-- About Page -->
+        <div id="about-page" class="page-content hidden">
+            <div class="page-container">
+                <h1>About Gourmet Adventures</h1>
+                <p>Welcome to Gourmet Adventures! We believe that cooking should be a joyful and accessible experience for everyone. Our journey started in a small kitchen with a big passion for creating and sharing delicious food. What began as a personal hobby has now blossomed into a community where food lovers from all over the world can find inspiration.</p>
+                <p>Our mission is to bring you well-tested recipes that are both simple to follow and packed with flavor. Whether you're a seasoned chef or just starting out, you'll find something here to excite your taste buds. We focus on using fresh, seasonal ingredients and providing clear, step-by-step instructions to ensure your success in the kitchen.</p>
+                <p>Thank you for joining us on this culinary adventure. We're excited to have you here!</p>
+            </div>
+        </div>
+        
+        <!-- Contact Page -->
+        <div id="contact-page" class="page-content hidden">
+             <div class="page-container">
+                <h1>Get in Touch</h1>
+                <p>Have a question, a suggestion, or just want to say hello? We'd love to hear from you! Please fill out the form below, and we'll get back to you as soon as possible.</p>
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for your message!');">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                     <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                     <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Gourmet Adventures. All Rights Reserved.</p>
+            <div class="footer-links">
+                 <a href="#">Facebook</a>
+                 <a href="#">Instagram</a>
+                 <a href="#">Pinterest</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Recipe Modal -->
+    <div id="recipeModal" class="hidden">
+        <div id="modalContent">
+            <!-- Modal content will be injected here by JavaScript -->
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
